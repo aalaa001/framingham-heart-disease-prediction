@@ -1,3 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+**/__pycache__/
 notebooks/.ipynb_checkpoints/framingham_mlp_preprocessing-checkpoint.ipynb
 notebooks/.ipynb_checkpoints/framingham_mlp_baseline-checkpoint.ipynb
 notebooks/.ipynb_checkpoints/framingham_mlp_baseline-checkpoint.ipynb
